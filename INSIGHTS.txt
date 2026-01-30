@@ -1,0 +1,25 @@
+Task 8 – Superstore Sales Analysis Insights
+
+1. Top Customers Drive Revenue:
+   - A small number of top customers contribute a large portion of total sales.
+   - Example: In Africa, the top 3 customers generate ~25,000 in sales.
+   - Suggestion: Focus on loyalty programs and VIP engagement for these customers.
+
+2. Month-over-Month Sales Trends:
+   - Sales fluctuate across months, showing seasonality.
+   - Example: November had a growth of +132k, while December dropped slightly by -52k.
+   - Suggestion: Plan promotions and inventory based on seasonal peaks.
+
+3. Dominant Products Per Category:
+   - Each category has top-selling products that drive most revenue.
+   - Example: Apple Smart Phone leads Technology (86k sales), Hon Executive Leather Armchair leads Furniture (58k sales).
+   - Suggestion: Prioritize marketing and stock for these high-performing products.
+
+4. Cumulative Sales & Running Totals:
+   - Total cumulative sales reach ~12.6M, showing steady business growth.
+   - Suggestion: Use running totals to monitor overall business trends.
+
+5. Region-wise Sales Distribution:
+   - Central region contributes 22% of total sales, South 12.6%, North 9.8%.
+   - Smaller regions like Canada and Caribbean contribute <1% each.
+   - Suggestion: Allocate resources and marketing efforts based on regional performance; consider expanding in low-performing regions.
